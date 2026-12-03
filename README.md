@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [3099-harshad-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3360-stone-removal-game) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [1051-height-checker](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1051-height-checker) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Counting Sort
 |  |
