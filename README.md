@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1021-remove-outermost-parentheses](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2222-number-of-ways-to-select-buildings) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
