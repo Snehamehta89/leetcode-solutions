@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0065-valid-number) |
 | [0344-reverse-string](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0344-reverse-string) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0069-sqrtx) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0258-add-digits) |
 | [3360-stone-removal-game](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3360-stone-removal-game) |
 ## Stack
