@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1021-remove-outermost-parentheses](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2222-number-of-ways-to-select-buildings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [3099-harshad-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -272,4 +274,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2222-number-of-ways-to-select-buildings) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
