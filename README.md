@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [1051-height-checker](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1051-height-checker) |
+| [1470-shuffle-the-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2951-find-the-peaks) |
 | [3452-sum-of-good-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3452-sum-of-good-numbers) |
