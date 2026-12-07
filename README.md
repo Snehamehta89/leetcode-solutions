@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
+| [2485-find-the-pivot-integer](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 | [3099-harshad-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3360-stone-removal-game) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2222-number-of-ways-to-select-buildings) |
+| [2485-find-the-pivot-integer](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 ## Euclidean Algorithm
 |  |
 | ------- |
