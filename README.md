@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [1051-height-checker](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1051-height-checker) |
 | [1470-shuffle-the-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1470-shuffle-the-array) |
+| [2256-minimum-average-difference](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2951-find-the-peaks) |
 | [3452-sum-of-good-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3452-sum-of-good-numbers) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2222-number-of-ways-to-select-buildings) |
+| [2256-minimum-average-difference](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 ## Euclidean Algorithm
 |  |
