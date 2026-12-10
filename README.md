@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [2256-minimum-average-difference](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2951-find-the-peaks) |
 | [3452-sum-of-good-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3452-sum-of-good-numbers) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
+| [2295-replace-elements-in-an-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0258-add-digits) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3360-stone-removal-game) |
 ## Stack
 |  |
