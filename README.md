@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1021-remove-outermost-parentheses](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2222-number-of-ways-to-select-buildings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
