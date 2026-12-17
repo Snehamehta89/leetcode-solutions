@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1922-count-good-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1922-count-good-numbers) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2485-find-the-pivot-integer](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 | [3099-harshad-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3099-harshad-number) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Memoization
 |  |
 | ------- |
