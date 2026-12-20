@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0682-baseball-game](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0682-baseball-game) |
+| [0969-pancake-sorting](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0969-pancake-sorting) |
 | [1051-height-checker](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1051-height-checker) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1470-shuffle-the-array) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0969-pancake-sorting](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0969-pancake-sorting) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
+| [0969-pancake-sorting](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0969-pancake-sorting) |
 | [1051-height-checker](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1051-height-checker) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -284,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0179-largest-number) |
+| [0969-pancake-sorting](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0969-pancake-sorting) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## String Matching
