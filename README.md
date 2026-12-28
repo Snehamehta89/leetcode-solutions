@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0607-sales-person](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0607-sales-person) |
 | [0619-biggest-single-number](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0619-biggest-single-number) |
 | [0627-swap-sex-of-employees](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0627-swap-sex-of-employees) |
+| [1179-reformat-department-table](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1179-reformat-department-table) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
