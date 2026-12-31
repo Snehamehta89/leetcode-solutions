@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1051-height-checker) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1470-shuffle-the-array) |
+| [1672-richest-customer-wealth](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/Snehamehta89/leetcode-solutions/tree/master/2256-minimum-average-difference) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Snehamehta89/leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [1672-richest-customer-wealth](https://github.com/Snehamehta89/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Snehamehta89/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Two Pointers
 |  |
